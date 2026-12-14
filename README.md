@@ -1,31 +1,31 @@
-# Hi, I'm Diego! 
+# Hi, I'm Diego 👋
 
-Software Architect and Fullstack Lead Developer with extensive experience building applications from the ground up. My daily driver? Turning business visions into robust architectures, leading passionate engineering teams, and coding highly scalable end-to-end services.
+I'm a **Tech Lead and full-stack developer** based in Paris. I build web and mobile apps with TypeScript, from the first React screen to production on Kubernetes.
 
----
+[Portfolio](https://gomezdiego.dev) · [LinkedIn](https://www.linkedin.com/in/gomez-diego-dev) · [CV in English (PDF)](https://gomezdiego.dev/CV_Diego_GOMEZ_EN.pdf)
 
-### What I Do
+## At Rodium
 
-*   **Architecture & Strategy:** Tech stack selection, microservices design, cloud infrastructure, and system decoupling.
-*   **Management & Leadership:** Mentoring technical teams, driving Agile methodologies, and aligning engineering goals with product roadmaps.
-*   **Cross-Platform Development:** Designing and deploying complex Web applications and high-performance Mobile apps.
-*   **End-to-End Services:** Managing the full software development lifecycle, from secure APIs to CI/CD automated pipelines.
+I've shipped **10+ client projects** since 2025.
 
----
+- Built a **RAG assistant** that checks its answers against the original documents.
+- Deployed and operated **13 microservices** for a legal platform with Stripe payments, using Terraform and Kubernetes on Scaleway.
+- Mentored **2 developers** through pair programming and reviewed **350+ pull requests**.
 
-### My Tech Stack
+## Games you can play
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Frontend & Mobile** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white) |
-| **Backend & API** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-0052CC?style=for-the-badge&logo=postman&logoColor=white) |
-| **Architecture & Cloud**| ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) |
+I grew up playing Parqués with my family in Colombia. Bringing it online led me to build Skyoo and eventually invent my own card game, Boom.
 
----
+| [Boom](https://boom.gomezdiego.dev) | [Parqués](https://parques.gomezdiego.dev) | [Skyoo](https://skyoo.gomezdiego.dev) |
+| :--- | :--- | :--- |
+| [![Boom’s ink-style cards](assets/boom.webp)](https://boom.gomezdiego.dev) | [![Parqués pixel-art board](assets/parques.webp)](https://parques.gomezdiego.dev) | [![Skyoo’s twelve-card grid](assets/skyoo.webp)](https://skyoo.gomezdiego.dev) |
+| I designed the rules and illustrated a 120-card deck in SVG. Last player standing wins. | A Colombian board game in pixel art. Play online with friends or against bots. | A self-hosted card game that works offline as a PWA. Lowest score wins. |
+| Next.js, Hono, Socket.IO, Zod | Next.js, Canvas 2D, Socket.IO, Redis | Next.js, Hono, Socket.IO |
+| [Play (2–10)](https://boom.gomezdiego.dev) · [Case study](https://gomezdiego.dev/en/boom) | [Play (2–4)](https://parques.gomezdiego.dev) · [Case study](https://gomezdiego.dev/en/parques) | [Play (up to 8)](https://skyoo.gomezdiego.dev) · [Case study](https://gomezdiego.dev/en/skyoo) |
 
-### Let's Connect!
+## Tech stack
 
-*   **Website:** [gomezdiego.dev](https://gomezdiego.dev)
-*   **LinkedIn:** www.linkedin.com/in/gomez-diego-dev
-*   **Parting Thought:** "The best technology isn't the trendiest one—it's the one that solves the business problem in the most elegant and scalable way."
+- **Web & mobile** · TypeScript, React, Next.js, React Native (Expo), Tailwind CSS
+- **Backend & data** · Node.js, NestJS, Hono, Python (FastAPI), PostgreSQL, MongoDB, Redis
+- **Generative AI** · RAG, LangChain, LangGraph, Mistral, OpenAI, Qdrant, Langfuse
+- **Infrastructure** · Docker, Kubernetes, Terraform, Scaleway, GitHub Actions

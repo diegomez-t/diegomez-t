@@ -1,0 +1,31 @@
+name: Link public game repositories
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update project headings only when the repository is public
+        run: |
+          for game in boom parques skyoo; do
+            repo="diegomez-t/$game"
+            # Anonymous requests see public repositories only.
+            status=$(curl -sS --retry 2 -o repo.json -w '%{http_code}' "https://api.github.com/repos/$repo")
+            if [ "$status" = 404 ]; then continue; fi
+            test "$status" = 200
+            jq -e --arg repo "$repo" '.full_name == $repo and .private == false' repo.json
+            sed -i "/^| \[Boom\]/s|https://$game\.gomezdiego\.dev)|https://github.com/$repo)|" README.md
+          done
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Link newly public game repositories' -- README.md
+          git push
