@@ -16,7 +16,7 @@ I've shipped **10+ client projects** since 2025.
 
 I grew up playing Parqués with my family in Colombia. Bringing it online led me to build Skyoo and eventually invent my own card game, Boom.
 
-| [Boom](https://boom.gomezdiego.dev) | [Parqués](https://parques.gomezdiego.dev) | [Skyoo](https://skyoo.gomezdiego.dev) |
+| [Boom](https://github.com/diegomez-t/boom) | [Parqués](https://parques.gomezdiego.dev) | [Skyoo](https://skyoo.gomezdiego.dev) |
 | :--- | :--- | :--- |
 | [![Boom’s ink-style cards](assets/boom.webp)](https://boom.gomezdiego.dev) | [![Parqués pixel-art board](assets/parques.webp)](https://parques.gomezdiego.dev) | [![Skyoo’s twelve-card grid](assets/skyoo.webp)](https://skyoo.gomezdiego.dev) |
 | I designed the rules and illustrated a 120-card deck in SVG. Last player standing wins. | A Colombian board game in pixel art. Play online with friends or against bots. | A self-hosted card game, installable as a PWA with offline solo play. Lowest score wins. |
